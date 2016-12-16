@@ -27,6 +27,12 @@ This Organization is focused for Managing all SIT field ,
 
 JIT , Advanced Business etc.
 
+ WIT is one of Best Research based company in year 2016.
+
+
+Note:  WIT   is  the   Most  Powerful  Organization   in  2016   History.
+
+
 Our Organization Structure
 
 Our Company expects hardworking and God fearing employee.
